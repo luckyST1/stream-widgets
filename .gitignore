@@ -1,0 +1,14 @@
+# окружение и сборка
+.venv/
+__pycache__/
+build/
+dist/
+*.spec
+# локальные данные
+settings.json
+settings.tmp
+server.log
+cover.jpg
+nowplaying.txt
+title.txt
+artist.txt

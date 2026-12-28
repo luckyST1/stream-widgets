@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Настройки виджетов</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="settings.css">
+</head>
+<body>
+  <header>
+    <h1>Настройки виджетов</h1>
+    <nav id="tabs"></nav>
+    <span id="status" class="status"></span>
+  </header>
+  <main>
+    <section class="panel">
+      <form id="form" autocomplete="off"></form>
+      <div class="actions"><button type="button" id="reset" class="ghost">Сбросить к стандартным</button></div>
+    </section>
+    <section class="preview-col">
+      <div class="obs">
+        <div class="obs-title">Адрес для OBS (Источник → Браузер)</div>
+        <div class="obs-row"><code id="obsUrl"></code><button type="button" id="copy">Копировать</button></div>
+        <div class="obs-hint" id="obsHint"></div>
+      </div>
+      <div class="preview-bar">
+        <span>Превью</span>
+        <div class="bgs" id="bgs">
+          <button type="button" data-bg="dark" class="on">тёмный</button>
+          <button type="button" data-bg="checker">клетка</button>
+          <button type="button" data-bg="light">светлый</button>
+        </div>
+      </div>
+      <div id="previewBox" class="preview bg-dark"><iframe id="preview" title="Превью"></iframe></div>
+      <p class="hint">Изменения сохраняются сами и применяются в OBS примерно через полсекунды —
+        обновлять источник не нужно.</p>
+    </section>
+  </main>
+  <script src="config.js"></script>
+  <script src="settings.js"></script>
+</body>
+</html>

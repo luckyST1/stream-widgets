@@ -1,0 +1,19 @@
+/* Общие шрифты виджетов.
+   JejuMyeongjo — название трека и ники (OFL, лицензия: fonts/JejuMyeongjo-OFL.txt),
+   лежит в папке, с кириллицей.
+   Helvetica Neue — весь остальной текст. Берётся из шрифтов, установленных в Windows
+   (Thin/Light/Roman/Medium/Bold); если её нет — Arial. */
+@font-face { font-family: "JejuMyeongjo"; src: local("JejuMyeongjo"), url("fonts/JejuMyeongjo-Regular.woff2") format("woff2"); font-weight: 400; font-display: block; }
+
+@font-face { font-family: "HN"; font-weight: 200; src: local("Helvetica Neue Thin"),   local("HelveticaNeue-Thin"); }
+@font-face { font-family: "HN"; font-weight: 300; src: local("Helvetica Neue Light"),  local("HelveticaNeue-Light"); }
+@font-face { font-family: "HN"; font-weight: 400; src: local("Helvetica Neue Roman"),  local("HelveticaNeue-Roman"), local("Helvetica Neue"), local("HelveticaNeue"); }
+@font-face { font-family: "HN"; font-weight: 400; font-style: italic; src: local("Helvetica Neue Italic"), local("HelveticaNeue-Italic"); }
+@font-face { font-family: "HN"; font-weight: 300; font-style: italic; src: local("Helvetica Neue Light Italic"), local("HelveticaNeue-LightItalic"); }
+@font-face { font-family: "HN"; font-weight: 500; src: local("Helvetica Neue Medium"), local("HelveticaNeue-Medium"); }
+@font-face { font-family: "HN"; font-weight: 700; src: local("Helvetica Neue Bold"),   local("HelveticaNeue-Bold"); }
+
+:root {
+  --sans: "HN", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --serif: "JejuMyeongjo", "HN", serif;
+}
